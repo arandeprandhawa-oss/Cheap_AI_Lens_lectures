@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<title>Summary | 2026-05-17_20-29_sunday-evening-lecture</title><style>
+body{font-family:Georgia,serif;max-width:900px;margin:0 auto;padding:24px;color:#1a1a1a;background:#fafafa}
+h1{color:#1e5aa0;border-bottom:2px solid #1e5aa0;padding-bottom:8px}
+h2{color:#1e5aa0;font-size:1.15em;margin:20px 0 8px}
+h3{color:#444;font-size:1em;margin:14px 0 6px}
+.cap-hdr{background:#1e5aa0;color:white;padding:10px 16px;border-radius:4px;margin:24px 0 12px;font-family:Arial,sans-serif;font-size:13px;display:flex;justify-content:space-between}
+.ss-hdr{background:#2d6a4f;color:white;padding:10px 16px;border-radius:4px;margin:24px 0 12px;font-family:Arial,sans-serif;font-size:13px}
+.note-hdr{background:#a05020;color:white;padding:10px 16px;border-radius:4px;margin:24px 0 12px;font-family:Arial,sans-serif;font-size:13px}
+.img-type{background:#fff8e6;border:1px solid #e8c840;border-left:3px solid #c8a000;padding:6px 12px;border-radius:0 4px 4px 0;font-size:12px;color:#7a5800;margin-bottom:12px;font-family:Arial,sans-serif}
+.smart-replace{background:#eef8ff;border:1px solid #8bbce8;border-left:4px solid #1e5aa0;padding:8px 12px;border-radius:0 4px 4px 0;font-size:12px;color:#24445f;margin:8px 0 12px;font-family:Arial,sans-serif}
+img.cimg{max-width:100%;border:1px solid #ddd;border-radius:4px;margin:8px 0 16px}
+.ans-lbl{color:#2d6a4f;font-weight:bold;margin-top:12px;font-family:Arial,sans-serif;font-size:13px}
+.q-txt{font-style:italic;color:#555;margin:8px 0}
+ul,ol{padding-left:1.5em}li{margin-bottom:4px}
+p{line-height:1.7;margin:8px 0}
+.footer{margin-top:40px;padding-top:12px;border-top:1px solid #ddd;font-size:11px;color:#aaa;font-family:Arial,sans-serif;text-align:center}
+.toc{background:#f0f5ff;border:1px solid #c0d0f0;border-radius:4px;padding:16px 20px;margin:16px 0}
+.toc a{color:#1e5aa0;text-decoration:none;display:block;margin:4px 0;font-family:Arial,sans-serif;font-size:13px}
+.math-block{margin:12px 0; overflow-x:auto; text-align:center}
+</style>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true,
+    processEnvironments: true
+  },
+  options: {
+    skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+  }
+};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js"></script>
+</head><body>
+<h1>Lecture Summary</h1>
+<p style="font-family:Arial,sans-serif;font-size:13px;color:#666">Session: 2026-05-17_20-29_sunday-evening-lecture | 1 captures | LectureLens</p>
+<h2>Lecture Summary: System of Linear Equations and Gaussian Elimination</h2>
+<h2>Main Topic and Learning Objectives</h2>
+<p><strong>Topic:</strong> Solving Systems of Linear Equations using Gaussian Elimination</p>
+<p><strong>Learning Objectives:</strong></p>
+<ul>
+<li>Represent a system of linear equations as an augmented matrix</li>
+<li>Apply row operations systematically to reduce a matrix to row echelon form</li>
+<li>Use back-substitution to find the solution to the system</li>
+<li>Verify solutions by substituting into the original equations</li>
+</ul>
+<h2>Key Concepts</h2>
+<h3>System of Linear Equations</h3>
+<p>A system of linear equations consists of multiple linear equations that must be satisfied simultaneously. The goal is to find values for all variables that make all equations true at the same time.</p>
+<h3>Augmented Matrix</h3>
+<p>An augmented matrix is a compact representation of a system of linear equations where:</p>
+<ul>
+<li>Each row represents one equation</li>
+<li>Coefficients of variables form the left portion</li>
+<li>Constants (right-hand sides) form the augmented column after the vertical bar</li>
+</ul>
+<h3>Gaussian Elimination</h3>
+<p>Gaussian elimination is a systematic method for solving systems of linear equations by:</p>
+<p>1. Converting the system to an augmented matrix</p>
+<p>2. Using elementary row operations to create zeros below the main diagonal</p>
+<p>3. Obtaining an upper triangular form (row echelon form)</p>
+<p>4. Using back-substitution to solve for variables</p>
+<h3>Elementary Row Operations</h3>
+<p>Three types of row operations preserve the solution set:</p>
+<p>1. <strong>Scalar multiplication:</strong> Multiply a row by a non-zero constant</p>
+<p>2. <strong>Row addition:</strong> Add a multiple of one row to another row</p>
+<p>3. <strong>Row interchange:</strong> Swap two rows</p>
+<h2>Problem Setup</h2>
+<h3>Original System of Equations</h3>
+<p>The system being solved is:</p>
+<div class="math-block">
+$$\begin{cases}
+6x + 3y - 3z = 9 \\
+5x + 4y - 4z = 0 \\
+4x + 3y + 6z = 37
+\end{cases}$$
+</div>
+<h3>Initial Augmented Matrix</h3>
+<p>This system corresponds to the augmented matrix:</p>
+<div class="math-block">
+$$\left[\begin{array}{ccc|c}
+6 & 3 & -3 & 9 \\
+5 & 4 & -4 & 0 \\
+4 & 3 & 6 & 37
+\end{array}\right]$$
+</div>
+<h2>Step-by-Step Solution Process</h2>
+<h3>Step 1: Simplify the First Row</h3>
+<p>Divide Row 1 by 3 to obtain smaller, more manageable numbers:</p>
+<div class="math-block">
+$$R_1 \rightarrow \frac{1}{3}R_1$$
+</div>
+<div class="math-block">
+$$\left[\begin{array}{ccc|c}
+2 & 1 & -1 & 3 \\
+5 & 4 & -4 & 0 \\
+4 & 3 & 6 & 37
+\end{array}\right]$$
+</div>
+<h3>Step 2: Eliminate First Column of Row 2</h3>
+<p>Create a zero in the first position of Row 2 using the operation $2R_2 - 5R_1 \rightarrow R_2$:</p>
+<p>Calculate:</p>
+<ul>
+<li>$2R_2 = (10, 8, -8, 0)$</li>
+<li>$5R_1 = (10, 5, -5, 15)$</li>
+<li>$2R_2 - 5R_1 = (0, 3, -3, -15)$</li>
+</ul>
+<div class="math-block">
+$$\left[\begin{array}{ccc|c}
+2 & 1 & -1 & 3 \\
+0 & 3 & -3 & -15 \\
+4 & 3 & 6 & 37
+\end{array}\right]$$
+</div>
+<h3>Step 3: Eliminate First Column of Row 3</h3>
+<p>Create a zero in the first position of Row 3 using the operation $R_3 - 2R_1 \rightarrow R_3$:</p>
+<p>Calculate:</p>
+<ul>
+<li>$(4, 3, 6, 37) - 2(2, 1, -1, 3) = (0, 1, 8, 31)$</li>
+</ul>
+<div class="math-block">
+$$\left[\begin{array}{ccc|c}
+2 & 1 & -1 & 3 \\
+0 & 3 & -3 & -15 \\
+0 & 1 & 8 & 31
+\end{array}\right]$$
+</div>
+<h3>Step 4: Eliminate Second Column of Row 3</h3>
+<p>Create a zero in the second position of Row 3 using the operation $R_2 - 3R_3 \rightarrow R_2$:</p>
+<p>Calculate:</p>
+<ul>
+<li>$3R_3 = (0, 3, 24, 93)$</li>
+<li>$R_2 - 3R_3 = (0, 3, -3, -15) - (0, 3, 24, 93) = (0, 0, -27, -108)$</li>
+</ul>
+<p><strong>Final Row Echelon Form:</strong></p>
+<div class="math-block">
+$$\left[\begin{array}{ccc|c}
+2 & 1 & -1 & 3 \\
+0 & 3 & -3 & -15 \\
+0 & 0 & -27 & -108
+\end{array}\right]$$
+</div>
+<h3>Step 5: Back-Substitution</h3>
+<p>**Solve for $z$ from Row 3:**</p>
+<div class="math-block">
+$$-27z = -108$$
+</div>
+<div class="math-block">
+$$z = 4$$
+</div>
+<p>**Solve for $y$ from Row 2:**</p>
+<div class="math-block">
+$$3y - 3z = -15$$
+</div>
+<div class="math-block">
+$$3y - 3(4) = -15$$
+</div>
+<div class="math-block">
+$$3y - 12 = -15$$
+</div>
+<div class="math-block">
+$$3y = -3$$
+</div>
+<div class="math-block">
+$$y = -1$$
+</div>
+<p>**Solve for $x$ from Row 1:**</p>
+<div class="math-block">
+$$2x + y - z = 3$$
+</div>
+<div class="math-block">
+$$2x + (-1) - 4 = 3$$
+</div>
+<div class="math-block">
+$$2x - 5 = 3$$
+</div>
+<div class="math-block">
+$$2x = 8$$
+</div>
+<div class="math-block">
+$$x = 4$$
+</div>
+<h2>Verification</h2>
+<p>Substitute $x = 4$, $y = -1$, $z = 4$ back into the original equations:</p>
+<p><strong>Equation 1:</strong> </p>
+<div class="math-block">
+$$6(4) + 3(-1) - 3(4) = 24 - 3 - 12 = 9 \quad \checkmark$$
+</div>
+<p><strong>Equation 2:</strong> </p>
+<div class="math-block">
+$$5(4) + 4(-1) - 4(4) = 20 - 4 - 16 = 0 \quad \checkmark$$
+</div>
+<p><strong>Equation 3:</strong> </p>
+<div class="math-block">
+$$4(4) + 3(-1) + 6(4) = 16 - 3 + 24 = 37 \quad \checkmark$$
+</div>
+<p>All three equations are satisfied, confirming our solution is correct.</p>
+<h2>Final Answer</h2>
+<p>The solution to the system of linear equations is:</p>
+<div class="math-block">
+$$\boxed{x = 4, \quad y = -1, \quad z = 4}$$
+</div>
+<p>Or in vector form:</p>
+<div class="math-block">
+$$(x, y, z) = (4, -1, 4)$$
+</div>
+<h2>Major Conclusions and Takeaways</h2>
+<p>1. <strong>Systematic Approach:</strong> Gaussian elimination provides a structured, algorithmic method for solving systems of linear equations that works consistently regardless of the size of the system.</p>
+<p>2. <strong>Row Operations Preserve Solutions:</strong> Elementary row operations do not change the solution set of the system, which is why the method works.</p>
+<p>3. <strong>Simplification is Strategic:</strong> Simplifying rows early (like dividing Row 1 by 3) can make subsequent calculations easier and reduce arithmetic errors.</p>
+<p>4. <strong>Verification is Essential:</strong> Always check your solution by substituting back into the original equations to catch any arithmetic mistakes made during row reduction.</p>
+<p>5. <strong>Upper Triangular Form:</strong> The goal of forward elimination is to create an upper triangular matrix (zeros below the diagonal), which makes back-substitution straightforward.</p>
+<p>6. <strong>Back-Substitution Order:</strong> Always solve from the bottom row up, using previously found values to solve for remaining variables.</p>
+<h2>Questions and Answers</h2>
+<p><strong>Q1: Why do we divide Row 1 by 3 in the first step?</strong></p>
+<p><strong>A:</strong> Dividing by 3 simplifies the leading coefficient to 2 and reduces all entries in that row, making subsequent calculations cleaner. This is a strategic choice to minimize arithmetic complexity, though not strictly required.</p>
+<p><strong>Q2: Could we have used different row operations to arrive at the same answer?</strong></p>
+<p><strong>A:</strong> Yes! There are multiple valid sequences of row operations that lead to the same solution. For example, we could have swapped rows, used different multiples, or eliminated in a different order. The solution remains the same.</p>
+<p><strong>Q3: What does it mean that we obtained a unique solution?</strong></p>
+<p><strong>A:</strong> The system has exactly one solution point $(4, -1, 4)$ where all three planes (represented by the equations) intersect. This indicates the system is <strong>consistent</strong> and <strong>independent</strong> with full rank.</p>
+<p><strong>Q4: When should we use Gaussian elimination versus other methods?</strong></p>
+<p><strong>A:</strong> Gaussian elimination is ideal for:</p>
+<ul>
+<li>Systems with 3 or more variables</li>
+<li>Systems where row operations lead to simple arithmetic</li>
+<li>Computer implementations (algorithms)</li>
+<li>When a systematic, foolproof method is needed</li>
+</ul>
+<p>For 2×2 systems, substitution or elimination by addition might be faster by hand.</p>
+<p><strong>Q5: How do we know when to stop the forward elimination phase?</strong></p>
+<p><strong>A:</strong> Stop when you&#x27;ve achieved row echelon form: an upper triangular structure where all entries below the main diagonal are zero. At this point, you can begin back-substitution.</p>
+<div class="footer">Generated by Claude Sonnet &mdash; LectureLens &mdash; 2026-05-17_20-29_sunday-evening-lecture</div>
+</body></html>
